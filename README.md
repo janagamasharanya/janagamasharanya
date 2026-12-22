@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Sharanya 👋
 
-<!--
-**janagamasharanya/janagamasharanya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Computer Science & Engineering (Data Science)** undergraduate based in Hyderabad, India.  
+💡 Passionate about turning raw data into actionable insights with **Python, SQL, and Power BI**, and building interactive **AI-powered web applications**.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Tools
+* **Languages:** Python, SQL, JavaScript, HTML5, CSS3
+* **Data & BI:** Power BI, Pandas, NumPy, Matplotlib, Excel
+* **Development & AI:** Git, GitHub, Vercel, Generative AI APIs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Work
+* 🎮 **Grade Climb (F to A+):** Interactive browser game built and deployed on Vercel.
+* 📊 **Data Analytics & Dashboards:** Exploratory data analysis and interactive Power BI reporting.
+
+### 📫 Connect With Me
+* 💼 **LinkedIn:** https://linkedin.com
+* 📧 **Email:** janagamasharanya220@gmail.com
